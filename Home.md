@@ -1,7 +1,7 @@
 ##Current Effort
 * Laniakea surface and flowlines are in place
-* .vla rendering is slow - simplifying lines to increase performance (Mark SubbaRao)
-* Adding simple button sets to the repository (Mark SubbaRao)  
+* ,,.vla rendering is slow - simplifying lines to increase performance (Mark SubbaRao),,
+* ,,Adding simple button sets to the repository (Mark SubbaRao),,  
 
 ##Next Steps
 * Create smoothed version of Laniakea surface, reducing polygons as needed (Patrick McPike)
