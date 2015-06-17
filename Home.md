@@ -1,5 +1,5 @@
 ##Current Effort
-* Laniakea surface and flowlines are in place  
+* ~~Laniakea surface and flowlines~~  
 * ~~vla rendering is slow - simplifying lines to increase performance (Mark SubbaRao)~~  
 * ~~Adding simple button sets to the repository (Mark SubbaRao)~~  
 
